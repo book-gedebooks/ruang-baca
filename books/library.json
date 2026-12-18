@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "kdf": "PBKDF2-SHA256",
+ "iterations": 600000,
+ "salt": "PWy7WFeP4bANpf7VJurkKg==",
+ "catalog": "catalog.enc",
+ "books": 4988,
+ "guest": {
+  "api": "https://script.google.com/macros/s/AKfycbxsBYIkca7-98JJrteaU78faJWv_Jufcpu4upreZo8FA44z_WhMPXR3j9Ul2RWoQoW2qQ/exec",
+  "pub": {
+   "kty": "RSA",
+   "e": "AQAB",
+   "n": "0kHDv7zPCmzpOrw70SPQK7QLH6F2EpiKzZ0Gxj8BrJ1ip5n-WawZj1ae7zzVAvGoNpcIH3Pz4nfc5t7Kpw36UCTXLfZKPea5wPFluzrCmOMjvSwBdAvw4xhCSiGTQ-ygvBip4gk6R7hjI9ybUNmL8105KSP7ODJW9zbYo5oChjyqmnQVE9YsxUe09V79icP_1TYikxHAcYO5wjt5FPuKatcvpD0Z-NnWIUhl5l7mW6IntdgLIooJj3QS-em_OL-lIPhnwesBRCg-unqoRZuvG0AOeovAk7-CDT_zlMD5G3rPkYgWh4AIGYQG-U5AH-yYDCZtADd1tGRB7LDkXF3k0w",
+   "alg": "RSA-OAEP-256",
+   "ext": true
+  },
+  "adm": "598d3ce5062d1f4951ae8d10.enc",
+  "asalt": "qdpd7fd+CL2GgaKw8bwZtA==",
+  "arounds": 600000,
+  "gid": "371260936107-h0h02qh6eke5rnedoa4pbauagq8t3hkr.apps.googleusercontent.com"
+ }
+}
